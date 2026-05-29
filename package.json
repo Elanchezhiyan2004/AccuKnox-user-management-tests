@@ -1,0 +1,24 @@
+{
+  "name": "accuknox-user-management-tests",
+  "version": "1.0.0",
+  "description": "OrangeHRM User Management E2E automation – AccuKnox QA Trainee Assessment",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report",
+    "test:ui": "npx playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.19.41",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "orangehrm",
+    "e2e",
+    "qa"
+  ],
+  "license": "MIT"
+}

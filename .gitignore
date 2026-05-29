@@ -1,0 +1,15 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Debug/scratch files
+auth.json
+check*.js
+tests/debug-*.spec.ts
+tests/example.spec.ts
+"tests/test debug-tc07.spec.ts"
