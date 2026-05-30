@@ -1,0 +1,4 @@
+# Problem Statement 2 — Dependencies
+# app_health_checker.py uses Python standard library only (no extras needed)
+# system_health_monitor.py requires:
+psutil>=5.9.0
